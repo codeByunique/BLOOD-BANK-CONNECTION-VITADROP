@@ -1,0 +1,16 @@
+{
+  "name": "VitaDrop",
+  "short_name": "VitaDrop",
+  "description": "Connect Blood Donors with People in Need",
+  "start_url": "/blood_bank/index.php",
+  "display": "standalone",
+  "background_color": "#DC2626",
+  "theme_color": "#DC2626",
+  "icons": [
+    {
+      "src": "assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
